@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Amaan Khan — Frontend Developer</title>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      <img src="https://randomuser.me/api/portraits/thumb/men/75.jpg" alt="Amaan Khan" />
+    </div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Amaan Khan</h1>
+    <p class="lead">
+      Front-end developer building fast, accessible, and responsive web applications using
+      <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>, <strong>React</strong> and <strong>Next.js</strong>.
+      I ship production sites on <strong>Vercel</strong> and collaborate with Git &amp; GitHub.
+    </p>
+    <button class="cta-btn" id="open">Get in touch</button>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="container">
+    <h2>About</h2>
+    <p>
+      I design and implement modern user interfaces with a focus on performance, accessibility, and developer experience.
+      My work emphasizes semantic HTML, maintainable CSS (utility-first or component-based), and robust JavaScript logic.
+      I enjoy turning designs into pixel-perfect, production-ready features and improving site speed and SEO.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="container">
+    <h2>Technical Skills</h2>
+    <ul id="skills-list" class="skills-list">
+      <li class="skill" data-start="2019">
+        <strong>HTML5</strong>
+        <span class="since-badge">Semantic markup & accessibility</span>
+      </li>
+
+      <li class="skill" data-start="2019">
+        <strong>CSS3</strong>
+        <span class="since-badge">Responsive layouts, Flexbox & Grid</span>
+      </li>
+
+      <li class="skill" data-start="2020">
+        <strong>JavaScript (ES6+)</strong>
+        <span class="since-badge">DOM, fetch, async/await, modular code</span>
+      </li>
+
+      <li class="skill" data-start="2021">
+        <strong>React</strong>
+        <span class="since-badge">Components, hooks, state management</span>
+      </li>
+
+      <li class="skill" data-start="2022">
+        <strong>Next.js</strong>
+        <span class="since-badge">SSR/SSG, routing, Image & Performance optimizations</span>
+      </li>
+
+      <li class="skill" data-start="2022">
+        <strong>Tailwind CSS</strong>
+        <span class="since-badge">Utility-first styling & design systems</span>
+      </li>
+
+      <li class="skill" data-start="2019">
+        <strong>Git / GitHub</strong>
+        <span class="since-badge">Branching, PRs, code reviews</span>
+      </li>
+
+      <li class="skill" data-start="2023">
+        <strong>Vercel</strong>
+        <span class="since-badge">CI/CD, fast deployments</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="container">
+    <h2>Selected Projects</h2>
+    <ul class="projects-list">
+      <li>
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio implemented with Next.js and Tailwind CSS. Focused on accessibility, performance, and SEO best practices.</p>
+        <p class="meta">Tech: Next.js · Tailwind · Vercel · GitHub</p>
+        <p class="links"><a href="https://github.com/yourusername/portfolio" target="_blank">Code</a> · <a href="https://your-portfolio.vercel.app" target="_blank">Live</a></p>
+      </li>
+
+      <li>
+        <h3>E-commerce UI</h3>
+        <p>Reusable React component library and product listing UI crafted for speed and modularity. Includes accessible form controls and keyboard interactions.</p>
+        <p class="meta">Tech: React · Tailwind · Component-driven design</p>
+        <p class="links"><a href="https://github.com/yourusername/ecommerce-ui" target="_blank">Code</a> · <a href="https://ecommerce-ui.vercel.app" target="_blank">Live</a></p>
+      </li>
+
+      <li>
+        <h3>Landing Page</h3>
+        <p>SEO-friendly marketing landing page optimized for LCP/CLS and low TTFB; uses modern image optimization and semantic markup.</p>
+        <p class="meta">Tech: Next.js · Performance optimization · Responsive</p>
+        <p class="links"><a href="https://github.com/yourusername/landing-page" target="_blank">Code</a> · <a href="/projects/project06/index.html" target="_blank">Live (local copy)</a></p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Contact modal -->
+  <section id="contact">
+    <div class="modal-container" id="modal" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+        <button class="close-btn" id="close" aria-label="Close contact form">
+          <i class="fa fa-times"></i>
+        </button>
+
+        <div class="modal-header">
+          <h3 id="contact-title">Contact</h3>
+        </div>
+
+        <div class="modal-content">
+          <form class="modal-form" id="contact-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Describe your project or opportunity" rows="5" required></textarea>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+          </form>
+
+          <p class="contact-note">Or reach me directly at <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Amaan Khan — Front-end Developer. Built with Next.js, React, and Tailwind CSS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
